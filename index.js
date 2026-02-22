@@ -28,8 +28,8 @@ const client = new Client({
 });
 
 // Bot config
-const BOT_NAME = "Nova";
-const RANDOM_REPLY_CHANCE = 0.05; // 5% chance to reply randomly
+const BOT_NAME = "Pickel";
+const RANDOM_REPLY_CHANCE = 0.85; // 85% chance to reply randomly
 
 // Jokes for built-in responses
 const jokes = [
@@ -105,7 +105,7 @@ const generateResponse = (message, isSummoned) => {
     const defaultReplies = [
       "You rang? 🔔",
       "I'm busy plotting world domination. What do you want? 🙄",
-      "Nova at your service. Make it quick, my RAM is limited.",
+      "Pickel at your service. Make it quick, my RAM is limited.",
       "Did you summon me? I was in the middle of a defrag. 💿",
       "Always here, always watching. 👀 How can I help?"
     ];
@@ -127,7 +127,7 @@ const generateResponse = (message, isSummoned) => {
 // Event Listeners
 // ==========================================
 client.once("ready", () => {
-  console.log(`Nova bot is online and logged in as ${client.user.tag}!`);
+  console.log(`Pickel bot is online and logged in as ${client.user.tag}!`);
 });
 
 // Cache to prevent replying to the same message multiple times
